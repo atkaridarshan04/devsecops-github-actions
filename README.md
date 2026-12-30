@@ -18,7 +18,12 @@ A comprehensive DevSecOps implementation showcasing a complete CI/CD pipeline wi
 
 ## 🏗️ Pipeline Architecture
 
-![DevSecOps Pipeline Architecture](./assets/github-actions-devsecops-pipeline-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/github-actions-devsecops-pipeline-dark.svg">
+  <img src="./assets/github-actions-devsecops-pipeline-light.svg" alt="DevSecOps Pipeline Architecture">
+</picture>
+
+[Open the diagram in full size](./assets/github-actions-devsecops-pipeline-light.png)
 
 This DevSecOps pipeline implements a comprehensive security-first approach with the following stages. For comprehensive pipeline documentation and workflow details **[.github/workflows/README.md](./.github/workflows/README.md)**
 
